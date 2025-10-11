@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Discount Code Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Discount Code Generator</h1>
+    <p class="subtitle">Securely generate unique discount codes with real-time persistence.</p>
+
+    <section class="generator-card" id="generator">
+      <div class="center">
+        <div id="bigCode" class="big-code">—</div>
+
+        <div class="controls">
+          <button id="generateBtn" class="btn primary">
+            <span id="generateIcon" class="icon">✨</span>
+            Generate
+          </button>
+          <button id="copyBtn" class="btn">
+            <span class="icon">📋</span>
+            Copy
+          </button>
+          <button id="exportBtn" class="btn">
+            <span class="icon">⬇️</span>
+            Export CSV
+          </button>
+        </div>
+
+        <div class="status">
+          <span id="countText">Loading codes...</span>
+          <span id="maxMessage" class="max-message" hidden>⚠️ Maximum codes reached!</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="table-section">
+      <h2>Generated Codes</h2>
+      <div class="table-wrap">
+        <table id="codesTable">
+          <thead>
+            <tr><th>CODE (Latest First)</th></tr>
+          </thead>
+          <tbody id="codesBody">
+            </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>Project ID: <span id="appIdDisplay"></span> | User ID: <span id="userIdDisplay"></span></small>
+    </footer>
+  </main>
+
+  <div id="toastContainer" class="toast-container"></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
